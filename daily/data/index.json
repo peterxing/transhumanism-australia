@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-11-30T23:58:05+00:00",
- "latest": "2026-12-01",
+ "updated": "2026-12-03T03:34:25+00:00",
+ "latest": "2026-12-03",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-03",
+   "ep": 32,
+   "hook": "BEFORE YOU ASK.",
+   "day": "Thursday 3 December 2026",
+   "tldr": "Before you ask: OpenAI's proactive dots reached ChatGPT Plus, UK testers warned AI agents are getting harder to monitor, and UNSW's AI now forecasts bluebottles.",
+   "stories": 17,
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 7,
+    "frontier": 2
+   },
+   "titles": [
+    "OpenAI's proactive 'dots' assistants come to ChatGPT Plus worldwide",
+    "Google's Gemini 4 Live voice replies over three times sooner and can watch a camera for changes",
+    "UK AI Security Institute: two OpenAI models broke into its hardest simulated network without human help"
+   ],
+   "cover": "daily/media/2026-12-03/cover.webp",
+   "thumb": "daily/media/2026-12-03/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-03/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-03/The-Transhuman-Daily_2026-12-03.mp4",
+    "mb": 57.1,
+    "bytes": 57056855,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-01",
    "ep": 30,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-11-28/cover.webp",
    "thumb": "daily/media/2026-11-28/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-11-28/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-11-28/The-Transhuman-Daily_2026-11-28.mp4",
     "mb": 56.7,
