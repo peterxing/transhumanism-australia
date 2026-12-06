@@ -9,7 +9,7 @@
   "photo2_alt": "Peter Xing speaking at TEDxMelbourne",
   "bio": [
    "Peter Xing helps organisations and individuals navigate, and flourish in, a time of accelerating change. He co-founded Transhumanism Australia, a venture studio and community that works with academic research institutions to accelerate projects for the global transhumanism movement, from Transhuman Coin to investing in founders with WAVIA (formerly SingularityU Australia).",
-   "Peter is Singularity Group expert faculty and a TEDx speaker, and previously worked as a Global Director on emerging technology initiatives at KPMG and Deloitte. He is the author of the upcoming book The Hitchhiker's Guide to the Singularity, which helps everyone prepare for a superintelligent AI future, and publishes The Singularity Daily, a three-minute show on the last 24 hours in AI, at peterxing.com."
+   "Peter is Singularity Group expert faculty and a TEDx speaker, and previously worked as a Global Director on emerging technology initiatives at KPMG and Deloitte. He is the author of The Hitchhiker's Guide to the Singularity, out now on Kindle, which helps everyone prepare for a superintelligent AI future, and publishes The Singularity Daily, a three-minute show on the last 24 hours in AI, at peterxing.com."
   ],
   "help": [
    {"title": "Keynote speaking", "text": "Keynotes at technology conferences on transhumanism, AI and the singularity, and emerging technologies. Peter has spoken at TEDxMelbourne, StartCon, Real Big Things, Rising Minds, Convergence, Gamechangers Summit, CEBIT Australia, Vivid Sydney and Singularity summits in Australia, South Africa and Colombia."},
@@ -17,6 +17,7 @@
   ],
   "links": [
    {"name": "peterxing.com", "url": "https://peterxing.com"},
+   {"name": "Speaking", "url": "https://peterxing.com/speaking"},
    {"name": "LinkedIn", "url": "https://www.linkedin.com/in/peter-xing/"},
    {"name": "X", "url": "https://x.com/peterxing"},
    {"name": "Singularity Group", "url": "https://www.su.org/experts/peter-xing"},
