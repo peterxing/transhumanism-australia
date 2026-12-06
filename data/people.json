@@ -1,5 +1,5 @@
 {
- "_about": "Profile pages for the co-founders (/peterxing and /alysesue). Peter's recent talks are refreshed from peterxing.com/author.json each morning (data/peter-talks.json); everything else here is edited by hand.",
+ "_about": "Profile pages for the co-founders (/peterxing and /alysesue). Peter's recent talks are refreshed from peterxing.com/author.json each morning (data/peter-talks.json); everything else here is edited by hand. Peter's optional \"booking\" link is his profile's Book button (his Microsoft Bookings page since 6 Dec 2026); without it the button uses site.json's calendly.",
  "peterxing": {
   "name": "Peter Xing",
   "role": "Co-founder, Transhumanism Australia",
@@ -7,6 +7,7 @@
   "photo": "assets/img/people/peter-xing.webp",
   "photo2": "assets/img/people/peter-xing-tedx.webp",
   "photo2_alt": "Peter Xing speaking at TEDxMelbourne",
+  "booking": "https://bookings.cloud.microsoft/bookwithme/user/ca573cc1bf9b4a1ea794c1f58301d306%40microsoft.com?anonymous&ismsaljsauthenabled",
   "bio": [
    "Peter Xing helps organisations and individuals navigate, and flourish in, a time of accelerating change. He co-founded Transhumanism Australia, a venture studio and community that works with academic research institutions to accelerate projects for the global transhumanism movement, from Transhuman Coin to investing in founders with WAVIA (formerly SingularityU Australia).",
    "Peter is Singularity Group expert faculty and a TEDx speaker, and previously worked as a Global Director on emerging technology initiatives at KPMG and Deloitte. He is the author of The Hitchhiker's Guide to the Singularity, out now on Kindle, which helps everyone prepare for a superintelligent AI future, and publishes The Singularity Daily, a three-minute show on the last 24 hours in AI, at peterxing.com."
