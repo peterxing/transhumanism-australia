@@ -1,8 +1,8 @@
 {
  "_about": "Refreshed from Eventbrite by tools/build.mjs --refresh (twice a day in GitHub Actions): `upcoming` mirrors the organiser's live, non-cancelled events; when an event ends it moves to `past` (newest first) and stays there. `overrides` (keyed by Eventbrite event id) lets you add a talk title or speaker, or hide an event, without touching Eventbrite.",
- "updated": "2026-12-06T00:56:13.193Z",
+ "updated": "2026-12-07T01:09:42.975Z",
  "organizer": {
-  "followers": "213",
+  "followers": "214",
   "hostingYears": "8 years",
   "totalEvents": 98,
   "attendeesHosted": "1.4k"
