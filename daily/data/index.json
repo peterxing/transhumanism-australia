@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-11T08:38:45+00:00",
- "latest": "2026-12-11",
+ "updated": "2026-12-12T00:29:35+00:00",
+ "latest": "2026-12-12",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-12",
+   "ep": 41,
+   "hook": "THE LONG GAME.",
+   "day": "Saturday 12 December 2026",
+   "tldr": "The long game: OpenAI's Astra can work on one problem for over a day, a month of pills helped stroke patients recover and weekly home cooking went with lower dementia risk.",
+   "stories": 17,
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "OpenAI's GPT-6.3 Astra can work on one problem for hours, sometimes more than a day",
+    "A month of oral edaravone helped more stroke patients recover with little or no disability",
+    "Meta releases one AI model that learns from five kinds of brain recordings"
+   ],
+   "cover": "daily/media/2026-12-12/cover.webp",
+   "thumb": "daily/media/2026-12-12/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-12/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-12/The-Transhuman-Daily_2026-12-12.mp4",
+    "mb": 57.3,
+    "bytes": 57260426,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-11",
    "ep": 40,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-09/cover.webp",
    "thumb": "daily/media/2026-12-09/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-09/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-09/The-Transhuman-Daily_2026-12-09.mp4",
     "mb": 56.4,
