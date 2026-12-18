@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-16T23:41:49+00:00",
- "latest": "2026-12-17",
+ "updated": "2026-12-18T00:24:54+00:00",
+ "latest": "2026-12-18",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-18",
+   "ep": 47,
+   "hook": "PUT IT TO THE TEST.",
+   "day": "Friday 18 December 2026",
+   "tldr": "Put it to the test: Anthropic's AI offered 270 biology ideas for labs to check, a gene therapy's vision gains held for three years, and Atlas did 98% of a factory test.",
+   "stories": 17,
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "Anthropic's AI agents published 270 untested biology ideas, with up to $100M to test them",
+    "Google.org and DeepMind fund nine teams to test AI-generated hypotheses in the lab",
+    "The FDA let Paradromics open its speech brain-implant trial to people who can still walk"
+   ],
+   "cover": "daily/media/2026-12-18/cover.webp",
+   "thumb": "daily/media/2026-12-18/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-18/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-18/The-Transhuman-Daily_2026-12-18.mp4",
+    "mb": 56.7,
+    "bytes": 56690069,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-17",
    "ep": 46,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-15/cover.webp",
    "thumb": "daily/media/2026-12-15/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-15/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-15/The-Transhuman-Daily_2026-12-15.mp4",
     "mb": 53.7,
