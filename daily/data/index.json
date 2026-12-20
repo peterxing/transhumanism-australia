@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-18T23:45:13+00:00",
- "latest": "2026-12-19",
+ "updated": "2026-12-20T00:25:53+00:00",
+ "latest": "2026-12-20",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-20",
+   "ep": 49,
+   "hook": "THE LONG GAME.",
+   "day": "Sunday 20 December 2026",
+   "tldr": "The long game: Anthropic's next Claude won't help train AI from scratch, fatty food left mice's immune systems on edge for weeks, and the Wow! signal may have been hydrogen.",
+   "stories": 16,
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 4,
+    "intelligence": 5,
+    "frontier": 3
+   },
+   "titles": [
+    "Anthropic's next Claude will refuse to help train AI models from scratch, and its next big run is delayed",
+    "OpenAI's models wrote software for an unfamiliar AI chip, reaching 97% of its top speed in 28 hours",
+    "Given a virtual arm, AI models of the brain's movement centre started firing like the real thing"
+   ],
+   "cover": "daily/media/2026-12-20/cover.webp",
+   "thumb": "daily/media/2026-12-20/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-20/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-20/The-Transhuman-Daily_2026-12-20.mp4",
+    "mb": 54.7,
+    "bytes": 54712179,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-19",
    "ep": 48,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-17/cover.webp",
    "thumb": "daily/media/2026-12-17/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-17/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-17/The-Transhuman-Daily_2026-12-17.mp4",
     "mb": 58.6,
