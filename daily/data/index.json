@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-23T03:28:26+00:00",
- "latest": "2026-12-23",
+ "updated": "2026-12-24T00:13:32+00:00",
+ "latest": "2026-12-24",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-24",
+   "ep": 53,
+   "hook": "Are we there yet?",
+   "day": "Thursday 24 December 2026",
+   "tldr": "Are we there yet? The FDA has a decision date for psilocybin, Neuralink has its first pivotal-trial volunteer, and mice with fitter fat lived longer. Not quite there, but closer.",
+   "stories": 17,
+   "pillars": {
+    "longevity": 7,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 3
+   },
+   "titles": [
+    "The FDA aims to decide on a psilocybin treatment for depression by 4 July 2027",
+    "Neuralink implanted the first volunteer in its pivotal brain implant trial",
+    "The adult brain can rewire after a single burst of activity, MIT finds in mice"
+   ],
+   "cover": "daily/media/2026-12-24/cover.webp",
+   "thumb": "daily/media/2026-12-24/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-24/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-24/The-Transhuman-Daily_2026-12-24.mp4",
+    "mb": 43.3,
+    "bytes": 43336611,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-23",
    "ep": 52,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-20/cover.webp",
    "thumb": "daily/media/2026-12-20/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-20/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-20/The-Transhuman-Daily_2026-12-20.mp4",
     "mb": 54.7,
