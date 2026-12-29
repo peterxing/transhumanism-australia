@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-27T23:18:58+00:00",
- "latest": "2026-12-28",
+ "updated": "2026-12-29T01:55:03+00:00",
+ "latest": "2026-12-29",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-29",
+   "ep": 58,
+   "hook": "Don't think of doughnuts.",
+   "day": "Tuesday 29 December 2026",
+   "tldr": "Don't think of doughnuts. A robot steered by thought, a blood test that makes Alzheimer's diagnoses surer, insulin-making cells in disguise, and a Mars rover that won't stop.",
+   "stories": 14,
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 4,
+    "intelligence": 3,
+    "frontier": 2
+   },
+   "titles": [
+    "Somebody plans to steer a humanoid robot just by thinking, on stage in Las Vegas next week",
+    "A proposed speed limit for AI has blind spots, researchers say",
+    "An experimental Alzheimer's drug got a 'molecular passport' into the brain, in mice"
+   ],
+   "cover": "daily/media/2026-12-29/cover.webp",
+   "thumb": "daily/media/2026-12-29/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-29/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-29/The-Transhuman-Daily_2026-12-29.mp4",
+    "mb": 23.8,
+    "bytes": 23847283,
+    "seconds": 163.86
+   }
+  },
   {
    "date": "2026-12-28",
    "ep": 57,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-26/cover.webp",
    "thumb": "daily/media/2026-12-26/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-26/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-26/The-Transhuman-Daily_2026-12-26.mp4",
     "mb": 22.6,
