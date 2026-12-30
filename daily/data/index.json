@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-29T01:55:03+00:00",
- "latest": "2026-12-29",
+ "updated": "2026-12-30T00:32:51+00:00",
+ "latest": "2026-12-30",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-30",
+   "ep": 59,
+   "hook": "Why am I here?",
+   "day": "Wednesday 30 December 2026",
+   "tldr": "Why am I here? Doorways that make us forget, heart cells that seem to remember a beat, germs in mittens, a wheelchair steered by a colour, and a robot that met a vase.",
+   "stories": 14,
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 3
+   },
+   "titles": [
+    "Doorways can make us forget what we're carrying, but the evidence is mixed",
+    "A hacker stole code from two of Google's Gemini AI models over Christmas",
+    "A jelly made of crab shell and silk holds 50,000 times its own weight"
+   ],
+   "cover": "daily/media/2026-12-30/cover.webp",
+   "thumb": "daily/media/2026-12-30/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-30/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-30/The-Transhuman-Daily_2026-12-30.mp4",
+    "mb": 22.4,
+    "bytes": 22420648,
+    "seconds": 163.86
+   }
+  },
   {
    "date": "2026-12-29",
    "ep": 58,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-27/cover.webp",
    "thumb": "daily/media/2026-12-27/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-27/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-27/The-Transhuman-Daily_2026-12-27.mp4",
     "mb": 23.8,
