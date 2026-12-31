@@ -1,11 +1,40 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-30T00:32:51+00:00",
- "latest": "2026-12-30",
+ "updated": "2026-12-31T01:25:14+00:00",
+ "latest": "2026-12-31",
  "site": "https://transhuman.com.au/",
  "section": "https://transhuman.com.au/daily",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-31",
+   "ep": 60,
+   "hook": "Who's counting?",
+   "day": "Thursday 31 December 2026",
+   "tldr": "A New Year's countdown in true numbers: old age put off by ten years, eight quintillion ways to join eleven bricks, a five-governor tug at the plug, and one drop still to fall.",
+   "stories": 14,
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 3
+   },
+   "titles": [
+    "One generation has put off old age by about ten years, a study of memory suggests",
+    "AI chatbots that push back get more thinking out of us than ones that agree",
+    "Two Xiaomi robots folded 3,294 factory boxes in 20 hours, the company says"
+   ],
+   "cover": "daily/media/2026-12-31/cover.webp",
+   "thumb": "daily/media/2026-12-31/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-31/video.mp4",
+    "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-31/The-Transhuman-Daily_2026-12-31.mp4",
+    "mb": 25.2,
+    "bytes": 25183802,
+    "seconds": 171.93
+   }
+  },
   {
    "date": "2026-12-30",
    "ep": 59,
@@ -85,7 +114,7 @@
    "cover": "daily/media/2026-12-28/cover.webp",
    "thumb": "daily/media/2026-12-28/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-28/video.mp4",
     "release": "https://github.com/peterxing/transhumanism-australia/releases/download/td-ep-2026-12-28/The-Transhuman-Daily_2026-12-28.mp4",
     "mb": 25.5,
